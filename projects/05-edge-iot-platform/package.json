@@ -1,0 +1,19 @@
+{
+  "name": "edge-iot-platform",
+  "version": "1.0.0",
+  "description": "Edge IoT platform with device telemetry and OTA updates",
+  "scripts": {
+    "dev": "concurrently \"yarn frontend:dev\" \"yarn backend:dev\" \"yarn agent:dev\"",
+    "frontend:dev": "cd frontend && npm run dev",
+    "backend:dev": "cd backend && npm run dev",
+    "agent:build": "cd agent && cargo build --release",
+    "build": "yarn frontend:build && yarn backend:build && yarn agent:build",
+    "test": "yarn workspaces run test",
+    "docker:build": "docker-compose build"
+  },
+  "workspaces": ["frontend", "backend"],
+  "devDependencies": {
+    "concurrently": "^8.0.0",
+    "typescript": "^5.3.0"
+  }
+}

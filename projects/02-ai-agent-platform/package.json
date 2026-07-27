@@ -1,0 +1,19 @@
+{
+  "name": "ai-agent-platform",
+  "version": "1.0.0",
+  "description": "AI agent orchestration platform with RAG",
+  "scripts": {
+    "dev": "concurrently \"yarn frontend:dev\" \"yarn backend:dev\"",
+    "frontend:dev": "cd frontend && npm run dev",
+    "backend:dev": "cd backend && npm run dev",
+    "build": "yarn frontend:build && yarn backend:build",
+    "test": "yarn workspaces run test",
+    "docker:build": "docker-compose build",
+    "docker:up": "docker-compose up -d"
+  },
+  "workspaces": ["frontend", "backend"],
+  "devDependencies": {
+    "concurrently": "^8.0.0",
+    "typescript": "^5.3.0"
+  }
+}

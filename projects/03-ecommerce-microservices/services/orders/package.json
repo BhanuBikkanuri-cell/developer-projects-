@@ -1,0 +1,18 @@
+{
+  "name": "orders-service",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "amqp-connection-manager": "^3.8.0",
+    "pg": "^8.11.0",
+    "uuid": "^9.0.0",
+    "axios": "^1.6.0"
+  }
+}

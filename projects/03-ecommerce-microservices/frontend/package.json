@@ -1,0 +1,17 @@
+{
+  "name": "ecommerce-frontend",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "next": "^14.0.0",
+    "react-query": "^3.39.0",
+    "zustand": "^4.4.0",
+    "stripe": "^13.0.0"
+  }
+}

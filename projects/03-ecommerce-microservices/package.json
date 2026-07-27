@@ -1,0 +1,23 @@
+{
+  "name": "ecommerce-microservices",
+  "version": "1.0.0",
+  "description": "Microservices e-commerce platform with event-driven architecture",
+  "scripts": {
+    "dev": "docker-compose up -d",
+    "test": "yarn workspaces run test",
+    "lint": "yarn workspaces run lint",
+    "build": "yarn workspaces run build"
+  },
+  "workspaces": [
+    "services/users",
+    "services/catalog",
+    "services/cart",
+    "services/orders",
+    "services/payments",
+    "frontend"
+  ],
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "docker-compose": "^1.29.0"
+  }
+}

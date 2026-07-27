@@ -1,0 +1,24 @@
+{
+  "name": "advanced-portfolio-projects",
+  "version": "1.0.0",
+  "description": "Five advanced resume projects for developers",
+  "private": true,
+  "workspaces": [
+    "01-realtime-collab",
+    "02-ai-agent-platform",
+    "03-ecommerce-microservices",
+    "04-visualization-dashboard",
+    "05-edge-iot-platform"
+  ],
+  "scripts": {
+    "install-all": "yarn install",
+    "build-all": "yarn workspaces run build",
+    "test-all": "yarn workspaces run test",
+    "dev": "yarn workspaces run dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "eslint": "^8.55.0",
+    "prettier": "^3.1.0"
+  }
+}
